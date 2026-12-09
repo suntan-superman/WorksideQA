@@ -6,7 +6,7 @@
   "baseUrl": {
     "local": "http://127.0.0.1:5174",
     "staging": "https://merxus-staging.netlify.app",
-    "production": "https://merxus.com"
+    "production": "https://merxus.ai"
   },
   "devServer": {
     "enabled": true,
