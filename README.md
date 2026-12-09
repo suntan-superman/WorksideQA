@@ -204,3 +204,28 @@ npm run qa:release:dry
 npm run qa:release:radiusiq
 npm run qa:release:merxus
 ////////////////////////////////////////////////////////////
+
+## Coordinated Syncfusion regression runs
+
+SF-QA-01 inventory, current results, and regression standards are recorded in
+[`reports/WORKSIDE_SYNCFUSION_35_1_37_REGRESSION_REPORT.md`](reports/WORKSIDE_SYNCFUSION_35_1_37_REGRESSION_REPORT.md).
+
+Run every registered local Syncfusion regression suite from PowerShell:
+
+```powershell
+.\scripts\run-syncfusion-regression.ps1
+```
+
+Run one repository independently, for example:
+
+```powershell
+.\scripts\run-syncfusion-regression.ps1 -Repository route-logistics
+.\scripts\run-syncfusion-regression.ps1 -Repository radiusiq
+```
+
+Unregistered repositories are reported as `NOT CONFIGURED`; they are never
+reported as passing. A failure or blocker in one registered repository does
+not prevent the remaining repositories from running. Use
+`-ProductionReadOnly` only to record production suite registration status; this
+flag does not contact production. App-specific Playwright packages, configs,
+and tests belong in each app repository.

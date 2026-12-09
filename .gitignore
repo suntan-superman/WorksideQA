@@ -17,3 +17,5 @@ test-results/
 
 .maestro.local.ps1
 .worksideqa/
+
+reports/syncfusion/*.json
