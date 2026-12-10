@@ -19,3 +19,6 @@ test-results/
 .worksideqa/
 
 reports/syncfusion/*.json
+
+# Generated AnyRyde QA-02 runs
+/reports/anyryde/

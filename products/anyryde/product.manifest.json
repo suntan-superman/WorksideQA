@@ -104,5 +104,22 @@
     "release": ["smoke", "api", "firebase", "accessibility", "performance", "mobile"]
   },
   "personas": ["rider", "driver"],
-  "tags": ["web", "mobile", "firebase", "rideshare"]
+  "tags": ["web", "mobile", "firebase", "rideshare"],
+  "transportationRegression": {
+    "runner": "scripts/run-anyryde-regression.ps1",
+    "applicationRunner": "RydeIQ/rydeIQWeb/scripts/run-anyryde-regression.ps1",
+    "categories": [
+      "core",
+      "bidding",
+      "payments",
+      "reservations",
+      "reliability",
+      "communications",
+      "administration"
+    ],
+    "productionMutations": false,
+    "providerCalls": false,
+    "reportPath": "reports/anyryde",
+    "notes": "QA-02 deterministic canonical backend tests and existing Jest tests; no emulators or mobile builds. Stripe sandbox evidence is verified separately read-only."
+  }
 }
